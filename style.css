@@ -1,0 +1,77 @@
+body{
+    font-family: "Orbitron", serif;
+    font-optical-sizing: auto;
+    font-weight: weight;
+    font-style: normal;
+    font-size: 20px;
+    margin: 0%;
+    padding: 0%;
+    box-sizing: border-box;
+
+    
+}
+#main{
+    background-image:url(giphy.gif);
+    background-size:contain;
+    
+}
+.header{
+    background: rgb(50, 139, 50) ;
+    color:white;
+    display: flex;
+    justify-content:space-evenly;
+    font-size: 15px;
+}
+#nav1{
+    text-align: center;
+    color: white;
+    
+
+    
+
+}
+#btt{
+    margin: 25px;
+    padding: 20px 35px;
+    color: white;
+    background-color:green;
+    font-size:21px;
+    font-family: "Orbitron", serif;
+    border: none;
+    border-radius: 50px;
+    box-shadow:none;
+}
+#btt:hover{
+    box-shadow:1px -2px 2px rgb(159, 233, 142);
+    
+}
+.services-title{
+    text-align: center;
+}
+.flames{
+    margin: 20px;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+    height: auto;
+
+}
+.Development, .Application, .Design{
+    background:rgb(238, 227, 227);
+    border-top: 5px solid rgb(142, 241, 142) ;
+    border-radius: 10px;
+    padding: 20px;
+    height: inherit;
+}
+
+
+#title-left{
+    font-size: 50px;
+    border-bottom: 6px solid greenyellow;
+    border-radius: 50em;
+}
+.mark{
+    font-weight: bold;
+    
+}
